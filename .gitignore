@@ -6,3 +6,6 @@ node_modules/
 evidence/
 docs/plans/*.packed.html
 __pycache__/
+
+# 확인 스킬(verify-english-study) 실행 증거
+.verify/

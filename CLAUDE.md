@@ -36,6 +36,7 @@ git push origin main                   # 배포: GitHub Pages가 main 루트를 
 - 저장소가 공개다. 비밀 키를 넣지 않는다 — `app.js`의 Supabase 키는 공개용(publishable) 키뿐이다.
 - 진도 형식 `v[id] = [고친 시각, 다 봤음, 위치(초), 다시 볼 것]`을 바꾸면 이미 저장된 진도와 맞지 않는다. 바꿀 땐 옮기는 코드를 같이.
 - 화면을 바꾸면 커밋 전에 데스크톱(1280)·폰(400) 스크린샷을 사용자에게 보인다. AI 티 점검은 `/unslop`.
+- 띄우기·누르기·증거·끄기 절차는 스킬 `verify-english-study`(`.claude/skills/verify-english-study/`) — 8775에 따로 띄우고 브라우저에서 Supabase를 막아 운영 진도 DB를 건드리지 않는다.
 
 ## git 운영 (Claude 전담)
 작업 단위마다 커밋(한국어 제목: 무엇을 왜) → 시험 통과 → push(=배포). 버전 태그는 사용자가 쓰는 판이 바뀔 때.
